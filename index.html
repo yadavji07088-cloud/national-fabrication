@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>National Fabrication | Industrial Engineering</title>
+<meta name="description" content="National Fabrication - Industrial metal fabrication and engineering solutions in Gurugram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#071426;
+--navy2:#10243d;
+--blue:#087fe5;
+--light:#f1f5f9;
+--white:#fff;
+--text:#17263a;
+--muted:#64748b;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;color:var(--text);background:#fff}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+section{padding:95px 0;scroll-margin-top:80px}
+.section-head{text-align:center;margin-bottom:48px}
+.tag{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(30px,4vw,43px);color:var(--navy);margin:13px 0}
+.section-head p{color:var(--muted);max-width:650px;margin:auto;line-height:1.8}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 23px;border-radius:5px;font-weight:700;font-size:13px;transition:.3s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:#0066bf;transform:translateY(-3px)}
+.btn-outline{border-color:#ffffff80;color:#fff}
+.btn-outline:hover{background:#fff;color:var(--navy)}
+/* HEADER */
+header{height:78px;background:var(--navy);position:sticky;top:0;z-index:1000;border-bottom:1px solid #ffffff15}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:11px;color:white}
+.logo-mark{width:42px;height:42px;background:var(--blue);display:grid;place-items:center;font-size:23px;font-weight:900;border-radius:5px}
+.logo strong{display:block;font-size:16px;letter-spacing:1px}
+.logo small{font-size:9px;color:#9eb7d3;letter-spacing:2px}
+.nav-links{display:flex;align-items:center;gap:23px;color:#d5e1ef;font-size:11px;font-weight:700}
+.nav-links a:hover{color:#60b5ff}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:27px;cursor:pointer}
+/* HERO */
+.hero{min-height:680px;display:flex;align-items:center;color:white;position:relative;overflow:hidden;background:linear-gradient(90deg,#061326 0%,#071426ee 48%,#07142665 100%),url('https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero-content{max-width:730px;padding:95px 0}
+.hero-label{display:inline-block;border:1px solid #ffffff50;padding:10px 15px;font-size:10px;letter-spacing:2px;margin-bottom:27px;color:#9bd0ff}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.08;letter-spacing:-3px;margin-bottom:24px}
+.hero h1 span{color:#49aaff}
+.hero p{font-size:15px;line-height:1.9;color:#c5d2e2;max-width:570px;margin-bottom:32px}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:50px;margin-top:65px;border-top:1px solid #ffffff30;padding-top:25px}
+.hero-stats strong{font-size:25px;display:block}
+.hero-stats span{font-size:10px;color:#aebed0}
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.about-image{height:450px;position:relative}
+.about-image img{width:100%;height:100%;object-fit:cover;border-radius:7px}
+.image-label{position:absolute;bottom:20px;left:20px;background:var(--blue);color:white;padding:18px 22px;font-size:12px;font-weight:800;letter-spacing:1px}
+.about-text h2{font-size:39px;color:var(--navy);margin:14px 0 20px}
+.about-text p{font-size:14px;color:var(--muted);line-height:1.9;margin-bottom:17px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:25px 0}
+.about-points div{font-size:12px;font-weight:700}
+.about-points span{color:var(--blue);margin-right:7px}
+/* FEATURES */
+.features{background:var(--light)}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature{background:white;padding:30px 22px;border:1px solid #e6edf5;transition:.3s}
+.feature:hover{transform:translateY(-7px);box-shadow:0 15px 35px #0b284318}
+.feature-icon{width:48px;height:48px;background:#e6f3ff;color:var(--blue);display:grid;place-items:center;font-size:23px;border-radius:5px;margin-bottom:20px}
+.feature h3{font-size:15px;color:var(--navy);margin-bottom:12px}
+.feature p{font-size:12px;color:var(--muted);line-height:1.8}
+/* PRODUCTS */
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.product{border:1px solid #e7edf4;background:white;overflow:hidden;transition:.3s}
+.product:hover{transform:translateY(-6px);box-shadow:0 12px 30px #0b284318}
+.product img{width:100%;height:190px;object-fit:cover;display:block;background:#e5eaf0}
+.product-info{padding:17px}
+.product-info small{color:var(--blue);font-size:9px;font-weight:800;letter-spacing:1px}
+.product-info h3{font-size:14px;color:var(--navy);margin:8px 0}
+.product-info p{font-size:11px;line-height:1.7;color:var(--muted);min-height:38px}
+.product-info a{display:inline-block;margin-top:13px;color:var(--blue);font-size:11px;font-weight:800}
+/* FACILITIES */
+.facilities{background:var(--navy);color:white}
+.facilities .section-head h2{color:white}
+.facilities .section-head p{color:#aebed0}
+.facility-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:210px 210px;gap:15px}
+.facility-grid img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.facility-grid .large{grid-row:span 2}
+/* QUALITY */
+.quality-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.quality-card{padding:32px 25px;background:var(--light);border-left:3px solid var(--blue)}
+.quality-card h3{color:var(--navy);font-size:16px;margin:15px 0 10px}
+.quality-card p{color:var(--muted);font-size:12px;line-height:1.8}
+.quality-icon{font-size:27px;color:var(--blue)}
+/* TESTIMONIALS */
+.testimonials{background:#f6f8fb}
+.testimonial-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.testimonial{padding:27px;background:white;border:1px solid #e7edf4}
+.testimonial .stars{color:#e8a32c;letter-spacing:3px}
+.testimonial p{font-size:13px;color:var(--muted);line-height:1.9;margin:18px 0}
+.testimonial strong{font-size:12px;color:var(--navy)}
+/* CONTACT */
+.contact{background:var(--navy);color:white}
+.contact .section-head h2{color:white}
+.contact .section-head p{color:#aebed0}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}
+.contact-info h3{font-size:24px;margin-bottom:22px}
+.contact-item{display:flex;gap:15px;margin:23px 0}
+.contact-icon{width:42px;height:42px;flex-shrink:0;background:#123b65;color:#64baff;display:grid;place-items:center;border-radius:5px}
+.contact-item small{display:block;color:#9db1c7;margin-bottom:5px}
+.contact-item strong{font-size:13px;line-height:1.7;overflow-wrap:anywhere}
+.contact-form{background:white;padding:30px;border-radius:5px;color:var(--navy)}
+.contact-form h3{font-size:22px;margin-bottom:20px}
+.contact-form input,.contact-form textarea{width:100%;padding:14px;margin-bottom:13px;border:1px solid #dce4ed;outline:none;font-family:inherit;font-size:12px;border-radius:3px}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--blue)}
+.contact-form textarea{height:120px;resize:vertical}
+.contact-form button{width:100%}
+.map{margin-top:40px;height:310px;border:0;width:100%;border-radius:5px}
+/* FOOTER */
+footer{background:#040d19;color:white;padding:55px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;padding-bottom:40px}
+.footer-grid h3{font-size:13px;margin-bottom:20px}
+.footer-grid p,.footer-grid a{font-size:11px;color:#9caec2;line-height:2.2;display:block}
+.footer-grid a:hover{color:#60b5ff}
+.copyright{border-top:1px solid #ffffff20;padding-top:20px;display:flex;justify-content:space-between;gap:15px;color:#8b9caf;font-size:10px}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:950px){
+.nav-links{gap:12px;font-size:10px}
+.product-grid{grid-template-columns:repeat(3,1fr)}
+.feature-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:700px){
+section{padding:70px 0}
+header{height:68px}
+.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:68px;left:0;width:100%;background:var(--navy);padding:22px 5%;align-items:stretch;flex-direction:column;gap:19px;border-top:1px solid #ffffff20}
+.nav-links.active{display:flex}
+.nav-links .btn{width:100%}
+.hero{min-height:650px;background-position:60% center}
+.hero-content{padding:75px 0}
+.hero h1{letter-spacing:-2px}
+.hero-stats{gap:20px;justify-content:space-between}
+.hero-stats strong{font-size:20px}
+.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}
+.about-image{height:330px}
+.about-text h2{font-size:32px}
+.product-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+.product img{height:145px}
+.product-info{padding:12px}
+.feature-grid{gap:12px}
+.feature{padding:23px 16px}
+.facility-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px}
+.facility-grid .large{grid-row:auto;grid-column:span 2}
+.quality-grid,.testimonial-grid{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr 1fr}
+.copyright{flex-direction:column}
+}
+@media(max-width:390px){
+.product-grid{grid-template-columns:1fr}
+.hero-stats{gap:10px}
+.hero-stats strong{font-size:17px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a class="logo" href="#home">
+<div class="logo-mark">N</div>
+<div><strong>NATIONAL</strong><small>FABRICATION</small></div>
+</a>
+<button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+<nav class="nav-links" id="navLinks">
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#products">PRODUCTS</a>
+<a href="#facilities">FACILITIES</a>
+<a href="#quality">QUALITY</a>
+<a href="#contact">CONTACT</a>
+<a href="#contact" class="btn btn-primary">GET A QUOTE ↗</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+<div class="hero-label">INDUSTRIAL ENGINEERING & FABRICATION</div>
+<h1>ENGINEERING<br>EXCELLENCE.<br><span>BUILT TO PERFORM.</span></h1>
+<p>Discover precision-focused metal fabrication solutions, professional workmanship and dependable industrial services.</p>
+<div class="hero-buttons">
+<a href="#products" class="btn btn-primary">EXPLORE PRODUCTS ↗</a>
+<a href="#contact" class="btn btn-outline">CONTACT US</a>
+</div>
+<div class="hero-stats">
+<div><strong>01</strong><span>PRECISION</span></div>
+<div><strong>02</strong><span>ENGINEERING</span></div>
+<div><strong>03</strong><span>QUALITY FOCUS</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container about-grid reveal">
+<div class="about-image">
+<img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1000&q=85" alt="Industrial engineering workshop">
+<div class="image-label">ENGINEERING WITH PURPOSE</div>
+</div>
+<div class="about-text">
+<span class="tag">ABOUT OUR COMPANY</span>
+<h2>Building Stronger Industrial Solutions</h2>
+<p>National Fabrication is presented here as a metal fabrication and engineering business concept serving industrial and commercial requirements.</p>
+<p>Our proposed website highlights fabrication capabilities, product information, quality practices and customer communication in one professional corporate platform.</p>
+<div class="about-points">
+<div><span>✓</span> Precision Focus</div>
+<div><span>✓</span> Professional Approach</div>
+<div><span>✓</span> Customer Communication</div>
+<div><span>✓</span> Quality Awareness</div>
+</div>
+<a href="#contact" class="btn btn-primary">DISCUSS YOUR REQUIREMENT ↗</a>
+</div>
+</div>
+</section>
+
+<section class="features">
+<div class="container">
+<div class="section-head reveal">
+<span class="tag">OUR STRENGTHS</span>
+<h2>Why Choose Us</h2>
+<p>A professional approach to fabrication, engineering and industrial project requirements.</p>
+</div>
+<div class="feature-grid">
+<div class="feature reveal"><div class="feature-icon">⚙</div><h3>Precision Engineering</h3><p>Focus on accurate measurements and fabrication requirements.</p></div>
+<div class="feature reveal"><div class="feature-icon">🏭</div><h3>Industrial Approach</h3><p>Practical solutions for different metalworking applications.</p></div>
+<div class="feature reveal"><div class="feature-icon">✓</div><h3>Quality Awareness</h3><p>Attention to workmanship and inspection practices.</p></div>
+<div class="feature reveal"><div class="feature-icon">🤝</div><h3>Customer Focus</h3><p>Clear communication and requirement-based enquiries.</p></div>
+</div>
+</div>
+</section>
+
+<section id="products">
+<div class="container">
+<div class="section-head reveal">
+<span class="tag">OUR CATALOGUE</span>
+<h2>Products & Solutions</h2>
+<p>Illustrative product categories. Please confirm actual products and availability with the business.</p>
+</div>
+<div class="product-grid" id="productGrid"></div>
+</div>
+</section>
+
+<section class="facilities" id="facilities">
+<div class="container">
+<div class="section-head reveal">
+<span class="tag">OUR INFRASTRUCTURE</span>
+<h2>Facilities & Capabilities</h2>
+<p>Visual showcase of typical metal fabrication facilities and industrial processes.</p>
+</div>
+<div class="facility-grid reveal">
+<img class="large" src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1100&q=85" alt="Industrial factory">
+<img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=700&q=85" alt="Welding workshop">
+<img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=85" alt="Engineering machinery">
+<img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=700&q=85" alt="Industrial work">
+<img src="https://images.unsplash.com/photo-1581092335878-2d9ff86ca2bf?auto=format&fit=crop&w=700&q=85" alt="Manufacturing equipment">
+</div>
+</div>
+</section>
+
+<section id="quality">
+<div class="container">
+<div class="section-head reveal">
+<span class="tag">OUR COMMITMENT</span>
+<h2>Quality & Control</h2>
+<p>Quality-related information should be updated to reflect the business's actual inspection process and standards.</p>
+</div>
+<div class="quality-grid">
+<div class="quality-card reveal"><div class="quality-icon">⌖</div><h3>Measurement & Accuracy</h3><p>Attention to dimensions, measurements and fabrication specifications.</p></div>
+<div class="quality-card reveal"><div class="quality-icon">◈</div><h3>Material Inspection</h3><p>Material verification and inspection information can be added here.</p></div>
+<div class="quality-card reveal"><div class="quality-icon">✓</div><h3>Workmanship Review</h3><p>Review of finished work against agreed project requirements.</p></div>
+</div>
+</div>
+</section>
+
+<section class="testimonials">
+<div class="container">
+<div class="section-head reveal">
+<span class="tag">CUSTOMER EXPERIENCE</span>
+<h2>Client Stories</h2>
+<p>Customer feedback will appear here after genuine reviews are collected and approved.</p>
+</div>
+<div class="testimonial-grid">
+<div class="testimonial reveal"><div class="stars">★★★★★</div><p>Customer testimonial will be added here after receiving verified feedback.</p><strong>Verified Customer — To Be Added</strong></div>
+<div class="testimonial reveal"><div class="stars">★★★★★</div><p>Project experience and feedback can be showcased in this section.</p><strong>Verified Customer — To Be Added</strong></div>
+<div class="testimonial reveal"><div class="stars">★★★★★</div><p>Real client stories will help visitors understand the business better.</p><strong>Verified Customer — To Be Added</strong></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+<div class="section-head reveal">
+<span class="tag">GET IN TOUCH</span>
+<h2>Let's Discuss Your Project</h2>
+<p>Contact the business to discuss fabrication requirements and project enquiries.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-info">
+<h3>Contact Information</h3>
+<div class="contact-item"><div class="contact-icon">⌖</div><div><small>BUSINESS ADDRESS</small><strong>Shop No. 6, Near Cyber Park,<br>Jal Vihar Colony, Sector 46,<br>Gurugram, Haryana 122003, India</strong></div></div>
+<div class="contact-item"><div class="contact-icon">☎</div><div><small>PHONE</small><strong>+91 95401 00805</strong></div></div>
+<div class="contact-item"><div class="contact-icon">✉</div><div><small>EMAIL</small><strong>To be confirmed by business</strong></div></div>
+<a class="btn btn-outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=National+Fabrication+Jal+Vihar+Colony+Sector+46+Gurugram">OPEN GOOGLE MAPS ↗</a>
+</div>
+<form class="contact-form" id="contactForm">
+<h3>Send An Enquiry</h3>
+<input id="name" type="text" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Phone Number" required>
+<input id="email" type="email" placeholder="Email Address">
+<textarea id="message" placeholder="Tell us about your requirement..." required></textarea>
+<button class="btn btn-primary" type="submit">SEND ENQUIRY ↗</button>
+<p style="font-size:10px;color:#64748b;margin-top:12px">This demo enquiry form opens WhatsApp. Confirm the business contact number before publishing.</p>
+</form>
+</div>
+<iframe class="map" title="Business location map" loading="lazy" src="https://maps.google.com/maps?q=National%20Fabrication%20Jal%20Vihar%20Colony%20Sector%2046%20Gurugram&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<a class="logo" href="#home"><div class="logo-mark">N</div><div><strong>NATIONAL</strong><small>FABRICATION</small></div></a>
+<p style="margin-top:18px">Industrial fabrication and engineering business website concept.</p>
+</div>
+<div><h3>QUICK LINKS</h3><a href="#home">Home</a><a href="#about">About Company</a><a href="#products">Products</a><a href="#facilities">Facilities</a></div>
+<div><h3>INFORMATION</h3><a href="#quality">Quality</a><a href="#contact">Contact</a><a href="#contact">Enquiry</a></div>
+<div><h3>CONTACT</h3><p>Sector 46, Gurugram</p><p>+91 95401 00805</p><p>Email: To be confirmed</p></div>
+</div>
+<div class="copyright"><span>© <span id="year"></span> National Fabrication. Website concept.</span><span>Designed for Industrial Excellence.</span></div>
+</div>
+</footer>
+
+<script>
+const products=[
+["Mild Steel Fabrication","Metal fabrication category","https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122"],
+["Stainless Steel Components","Stainless steel category","https://images.unsplash.com/photo-1567789884554-0b844b597180"],
+["Industrial Metal Frames","Structural metal category","https://images.unsplash.com/photo-1581092160607-ee22621dd758"],
+["Custom Metal Structures","Custom fabrication category","https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc"],
+["Welded Metal Assemblies","Welding category","https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1"],
+["Steel Support Brackets","Metal components category","https://images.unsplash.com/photo-1581092160562-40aa08e78837"],
+["Industrial Platforms","Industrial structures category","https://images.unsplash.com/photo-1567789884554-0b844b597180"],
+["Metal Safety Guards","Safety fabrication category","https://images.unsplash.com/photo-1581092335878-2d9ff86ca2bf"],
+["Stainless Steel Railings","Architectural metal category","https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"],
+["Metal Gates & Grills","Custom metalwork category","https://images.unsplash.com/photo-1511818966892-d7d671e672a2"],
+["Industrial Enclosures","Enclosure category","https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc"],
+["Steel Storage Racks","Storage systems category","https://images.unsplash.com/photo-1581092160607-ee22621dd758"],
+["Metal Fabricated Panels","Panel fabrication category","https://images.unsplash.com/photo-1567789884554-0b844b597180"],
+["Precision Metal Parts","Precision components category","https://images.unsplash.com/photo-1581092160562-40aa08e78837"],
+["Heavy Duty Frames","Heavy fabrication category","https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122"],
+["Industrial Pipe Supports","Support components category","https://images.unsplash.com/photo-1581092335878-2d9ff86ca2bf"],
+["Sheet Metal Products","Sheet metal category","https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc"],
+["Welded Steel Brackets","Steel components category","https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1"],
+["Custom Fabricated Parts","Custom components category","https://images.unsplash.com/photo-1581092160607-ee22621dd758"],
+["Industrial Metal Solutions","Industrial solutions category","https://images.unsplash.com/photo-1567789884554-0b844b597180"]
+];
+const grid=document.getElementById("productGrid");
+products.forEach((p,i)=>{
+const card=document.createElement("article");
+card.className="product reveal";
+const img=document.createElement("img");
+img.src=p[2]+"?auto=format&fit=crop&w=700&q=80";
+img.alt=p[0];
+img.loading="lazy";
+const info=document.createElement("div");
+info.className="product-info";
+const label=document.createElement("small");
+label.textContent="PRODUCT CATEGORY "+String(i+1).padStart(2,"0");
+const title=document.createElement("h3");
+title.textContent=p[0];
+const desc=document.createElement("p");
+desc.textContent=p[1]+" — illustrative catalogue item. Confirm actual availability.";
+const link=document.createElement("a");
+link.href="#contact";
+link.textContent="ENQUIRE NOW →";
+info.append(label,title,desc,link);
+card.append(img,info);
+grid.appendChild(card);
+});
+const menuBtn=document.getElementById("menuBtn");
+const navLinks=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>{
+navLinks.classList.toggle("active");
+menuBtn.textContent=navLinks.classList.contains("active")?"×":"☰";
+});
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+navLinks.classList.remove("active");
+menuBtn.textContent="☰";
+}));
+document.getElementById("year").textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add("visible");
+observer.unobserve(entry.target);
+}
+});
+},{threshold:.08});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+document.getElementById("contactForm").addEventListener("submit",e=>{
+e.preventDefault();
+const businessNumber="919540100805";
+const text="Website enquiry for National Fabrication\nName: "+document.getElementById("name").value+"\nPhone: "+document.getElementById("phone").value+"\nEmail: "+document.getElementById("email").value+"\nRequirement: "+document.getElementById("message").value;
+window.open("https://wa.me/"+businessNumber+"?text="+encodeURIComponent(text),"_blank");
+});
+</script>
+</body>
+</html>
